@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tử Chiến Trên Không</title>
+    <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+    <div class="backdrop">
+        <img class="backdrop-img" src="images-trangchitiet/backdrop/backdrop1.jpg">
+    </div>
+
+    <div class="movie-box">
+        <div class="movie-poster">
+            <img class="poster" src="images-trangchitiet/poster/poster1.jpg">
+        </div>
+        <div class="movie-name">
+            <h2 class="name-vn">TỬ CHIẾN TRÊN KHÔNG</h2>
+            <h4 class="name-eng">Hijacked</h4>
+        </div>
+        <div class="movie-detail">
+            <h3 class="movie-info">Loại</h3>
+            <p class="movie-value">Phim Chiếu rạp</p>
+            <h3 class="movie-info">Thời lượng</h3>
+            <p class="movie-value">118 phút</p>
+            <h3 class="movie-info">Năm</h3>
+            <p class="movie-value">2025</p>
+            <h3 class="movie-info">Thể loại</h3>
+            <p class="movie-value">Hành động, Drama, Tội phạm</p>
+            <h3 class="movie-info">Quốc Gia</h3>
+            <p class="movie-value">Việt Nam</p>
+            <h3 class="movie-info">Đạo diễn</h3>
+            <p class="movie-value">Hàm Trần</p>
+            <h3 class="movie-info">Diễn viên</h3>
+            <p class="movie-value">Thái Hòa, Kaity Nguyễn, Thanh Sơn, Ma Ran Đô</p>
+        </div>
+
+        <div class="movie-buttons-container">
+            <div class="movie-btn-play">
+                <button class="btn-play" id="btn_play">▶ Xem ngay</button>
+            </div>
+            <div class="movie-btn-trailer">
+                <button class="btn-trailer" id="btn_trailer">Trailer</button>
+            </div>
+            <div class="movie-btn-icon">
+                <button class="icon" id="btn_like" type="button">
+                    <span id="like_text">Yêu thích</span>
+                    <img class="icon-pic" id="like_img" src="images-trangchitiet/icon/1.png">
+                </button>
+
+                <button class="icon" id="btn_add" type="button">
+                    <span id="add_text">Thêm vào</span>
+                    <img class="icon-pic" id="add_img" src="images-trangchitiet/icon/2.png">
+                </button>
+
+                <button class="icon" id="btn_cmt" type="button">
+                    <span>Bình luận</span>
+                    <img class="icon-pic" src="images-trangchitiet/icon/3.png">
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="movie-nd">
+        <h3 class="nd-title">Nội dung chính</h3>
+        <p class="nd">Lấy cảm hứng từ những vụ không tặc có thật tại Việt Nam giai đoạn hậu chiến thập niên 1970, Tử Chiến Trên Không xoay quanh chuyến bay định mệnh bất ngờ bị khống chế bởi băng cướp máu lạnh do tên Long (Thái Hòa thủ vai) cầm đầu hòng uy hiếp phi công đổi hướng bay ra nước ngoài. Giữa không gian chật hẹp lơ lửng trên bầu trời và tình thế ngàn cân treo sợi tóc, hai chiến sĩ cảnh vệ hàng không là Bình (Thanh Sơn) và Sơn (Ma Ran Đô) cùng các nữ tiếp viên (Kaity Nguyễn, Trâm Anh) đã phải bước vào một cuộc đấu trí lẫn đấu lực sinh tử để bảo vệ tính mạng của hàng chục hành khách vô tội. Với nhịp phim dồn dập nghẹt thở, những pha hành động cận chiến mãn nhãn cùng màn hóa thân xuất thần của dàn diễn viên thực lực, đây chắc chắn là bom tấn hành động Việt kịch tính đến phút chót mà bạn không thể bỏ lỡ!</p>
+    </div>
+
+
+    <!-- 1. KHUNG VIDEO XEM PHIM (mặc định ẩn) -->
+    <div id="video_phim_box" class="video-container">
+        <div class="video-header">
+            <h3 class="video-title">Đang phát: Phim chính thức</h3>
+            <button id="btn_close_phim" class="btn-close-video">Đóng video</button>
+        </div>
+    <!-- Đổi "phim.mp4" thành tên file video bạn chuẩn bị -->
+        <video id="video_phim" class="video-player" controls>
+            <source src="phim.mp4" type="video/mp4">
+            Trình duyệt của bạn không hỗ trợ xem video.
+        </video>
+    </div>
+
+<!-- 2. KHUNG VIDEO TRAILER (mặc định ẩn) -->
+    <div id="video_trailer_box" class="video-container">
+        <div class="video-header">
+            <h3 class="video-title">Đang phát: Trailer</h3>
+            <button id="btn_close_trailer" class="btn-close-video">Đóng video</button>
+        </div>
+    <!-- Đổi "trailer.mp4" thành tên file trailer bạn chuẩn bị -->
+        <video id="video_trailer" class="video-player" controls>
+            <source src="trailer.mp4" type="video/mp4">
+            Trình duyệt của bạn không hỗ trợ xem video.
+        </video>
+    </div>
+
+
+
+
+
+
+
+    <div class="movie-rating-container">
+        <h1 class="nd-title">Đánh giá</h1>
+        <div class="rate-box">
+            <div class="rate-sum">
+                <p>4.6</p>
+                <p class="star">★</p>
+            </div>
+            <div class="rating-star">
+                <span id="star1">★</span>
+                <span id="star2">★</span>
+                <span id="star3">★</span>
+                <span id="star4">★</span>
+                <span id="star5">★</span>
+            </div>
+        </div>
+        <p class="rate-thanks" id="rate_thanks"></p>
+    </div>
+
+
+    <div class="movie-cmt-container" id="cmt_section">
+        <h1 class="nd-title">Bình luận</h1>
+        <p class="cmt-empty" id="cmt_empty">Chưa có bình luận nào.</p>
+
+        <div class="movie-cmt-box">
+            <h3 class="cmt-box-title">Viết bình luận của bạn ngay!</h3>
+            <form class="cmt-form" id="cmt_form">
+                <textarea
+                    id="cmt_text"
+                    class="cmt-textarea"
+                    rows="4"
+                    placeholder="Để lại bình luận"
+                ></textarea>
+
+                <h3 class="cmt-name-label">Tên của bạn</h3>
+                <input
+                    id="cmt_name"
+                    type="text"
+                    class="cmt-name-input"
+                    placeholder="Tên của bạn"
+                />
+
+                <div class="cmt-submit-wrap">
+                    <button type="submit" class="cmt-submit-btn">Gửi bình luận</button>
+                </div>
+            </form>
+        </div>
+
+        <div id="cmt_list"></div>
+    </div>
+
+
+    <div class="movie-rcm-container">
+        <h2 class="nd-title">Các movie khác</h2>
+        <div class="movie-rcm-box">
+            <div>
+                <p class="name-mv-rcm">Tên phim 1</p>
+                <img class="poster-rcm" src="pic-mv/1.jpg">
+            </div>
+            <div>
+                <p class="name-mv-rcm">Tên phim 2</p>
+                <img class="poster-rcm" src="pic-mv/2.jpg">
+            </div>
+            <div>
+                <p class="name-mv-rcm">Tên phim 3</p>
+                <img class="poster-rcm" src="pic-mv/3.jpg">
+            </div>
+            <div>
+                <p class="name-mv-rcm">Tên phim 4</p>
+                <img class="poster-rcm" src="pic-mv/4.jpg">
+            </div>
+            <div>
+                <p class="name-mv-rcm">Tên phim 5</p>
+                <img class="poster-rcm" src="pic-mv/5.jpg">
+            </div>
+            <div>
+                <p class="name-mv-rcm">Tên phim 5</p>
+                <img class="poster-rcm" src="pic-mv/6.jpg">
+            </div>
+            <div>
+                <p class="name-mv-rcm">Tên phim 5</p>
+                <img class="poster-rcm" src="pic-mv/7.jpg">
+            </div>
+            <div>
+                <p class="name-mv-rcm">Tên phim 5</p>
+                <img class="poster-rcm" src="pic-mv/8.jpg">
+            </div>
+            <div>
+                <p class="name-mv-rcm">Tên phim 5</p>
+                <img class="poster-rcm" src="pic-mv/9.jpg">
+            </div>
+            <div>
+                <p class="name-mv-rcm">Tên phim 5</p>
+                <img class="poster-rcm" src="pic-mv/10.jpg">
+            </div>
+            <div>
+                <p class="name-mv-rcm">Tên phim 5</p>
+                <img class="poster-rcm" src="pic-mv/10.jpg">
+            </div>
+            <div>
+                <p class="name-mv-rcm">Tên phim 5</p>
+                <img class="poster-rcm" src="pic-mv/10.jpg">
+            </div>
+            <div>
+                <p class="name-mv-rcm">Tên phim 5</p>
+                <img class="poster-rcm" src="pic-mv/10.jpg">
+            </div>
+            <div>
+                <p class="name-mv-rcm">Tên phim 5</p>
+                <img class="poster-rcm" src="pic-mv/10.jpg">
+            </div>
+            <div>
+                <p class="name-mv-rcm">Tên phim 5</p>
+                <img class="poster-rcm" src="pic-mv/10.jpg">
+            </div>
+            
+
+            
+            
+        </div>
+
+
+
+
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
